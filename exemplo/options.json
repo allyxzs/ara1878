@@ -1,0 +1,56 @@
+{
+  "hours": 5,
+  "vehicle_height_m": 1.9,
+  "options": [
+    {
+      "name": "Central Garage",
+      "hourly": 6,
+      "daily_cap": 38,
+      "walk_min": 4,
+      "covered": true,
+      "ev": true,
+      "free_spots": 42,
+      "height_m": 2.1
+    },
+    {
+      "name": "Riverside Lot",
+      "hourly": 3.5,
+      "daily_cap": 22,
+      "walk_min": 11,
+      "covered": false,
+      "ev": false,
+      "free_spots": 18,
+      "height_m": 3.5
+    },
+    {
+      "name": "Station Park",
+      "hourly": 5,
+      "daily_cap": 30,
+      "walk_min": 6,
+      "covered": true,
+      "ev": true,
+      "free_spots": 7,
+      "height_m": 2.0
+    },
+    {
+      "name": "Old Town Bays",
+      "hourly": 4.2,
+      "daily_cap": 26,
+      "walk_min": 8,
+      "covered": false,
+      "ev": false,
+      "free_spots": 0,
+      "height_m": 2.6
+    },
+    {
+      "name": "Mall Deck",
+      "hourly": 7,
+      "daily_cap": 45,
+      "walk_min": 3,
+      "covered": true,
+      "ev": true,
+      "free_spots": 65,
+      "height_m": 2.2
+    }
+  ]
+}

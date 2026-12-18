@@ -1,0 +1,19 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="sans-serif">
+<rect width="760" height="320" fill="#0b1020"/>
+<text x="28" y="40" fill="#eef2ff" font-size="22" font-weight="700">ARA 1878 — Cost for the stay</text>
+<text x="28" y="84" fill="#aab6d3" font-size="15">Central Garage</text>
+<rect x="240" y="64" width="368.6" height="26" rx="13" fill="#60a5fa"/>
+<text x="618.6" y="84" fill="#eef2ff" font-size="15">30.0</text>
+<text x="28" y="130" fill="#aab6d3" font-size="15">Riverside Lot</text>
+<rect x="240" y="110" width="215.0" height="26" rx="13" fill="#60a5fa"/>
+<text x="465.0" y="130" fill="#eef2ff" font-size="15">17.5</text>
+<text x="28" y="176" fill="#aab6d3" font-size="15">Station Park</text>
+<rect x="240" y="156" width="307.1" height="26" rx="13" fill="#60a5fa"/>
+<text x="557.1" y="176" fill="#eef2ff" font-size="15">25.0</text>
+<text x="28" y="222" fill="#aab6d3" font-size="15">Old Town Bays</text>
+<rect x="240" y="202" width="258.0" height="26" rx="13" fill="#60a5fa"/>
+<text x="508.0" y="222" fill="#eef2ff" font-size="15">21.0</text>
+<text x="28" y="268" fill="#aab6d3" font-size="15">Mall Deck</text>
+<rect x="240" y="248" width="430.0" height="26" rx="13" fill="#60a5fa"/>
+<text x="680.0" y="268" fill="#eef2ff" font-size="15">35.0</text>
+</svg>
